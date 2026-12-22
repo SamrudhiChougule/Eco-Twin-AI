@@ -1,0 +1,10 @@
+case_type,case_name,n_generated,n_distinct,n_pareto,selected_id,selected_policy,score,makespan_h,total_cost,total_emissions_kg,risk_exposure,peak_combined_kw,total_tardiness_h,runtime_sec
+preset,Balanced,39,17,11,RISK_AWARE,RISK_AWARE,0.2981,26,334.073,1361.496,5.9868,259.878,0,16.5564
+preset,Productivity-focused,39,17,11,RISK_AWARE,RISK_AWARE,0.1987,26,334.073,1361.496,5.9868,259.878,0,17.0598
+preset,Cost-focused,39,17,11,"COMBINED(t=0.00,c=0.25,e=0.25,r=0.50)",COMBINED,0.3007,33,304.758,1374.18,13.3104,224.752,0,16.9847
+preset,Sustainability-focused,39,17,11,"COMBINED(t=0.00,c=0.00,e=0.75,r=0.25)",COMBINED,0.327,37,321.885,1243.32,16.1591,248.336,0,16.3889
+preset,Risk-focused,39,17,11,RISK_AWARE,RISK_AWARE,0.1987,26,334.073,1361.496,5.9868,259.878,0,13.1972
+constraint,"unconstrained(t=None,pk=None)",39,17,11,RISK_AWARE,RISK_AWARE,0.2981,26,334.073,1361.496,5.9868,259.878,0,19.1729
+constraint,"moderate_peak(t=5,pk=292.5)",39,9,11,RISK_AWARE,RISK_AWARE,0.4758,26,334.073,1361.496,5.9868,259.878,0,18.2679
+constraint,"tight_zero_tardiness(t=0,pk=225.8)",39,4,11,"COMBINED(t=0.00,c=0.00,e=0.25,r=0.75)",COMBINED,0.3003,33,308.154,1356.176,13.3061,224.752,0,17.045
+constraint,"deliberately_infeasible(t=0,pk=50.0)",39,0,11,INFEASIBLE_NONE,,,,,,,,,14.1333

@@ -1,0 +1,39 @@
+{
+  "environment": {
+    "os": "Windows-10-10.0.26200-SP0",
+    "python": "3.10.9",
+    "processor": "AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD"
+  },
+  "maintenance_predict_model_ms": {
+    "n": 30,
+    "mean": 217.3072,
+    "median": 186.8086,
+    "std": 97.2491,
+    "min": 155.2194,
+    "max": 664.826
+  },
+  "energy_forecast_warm_ms": {
+    "n": 20,
+    "mean": 55.2434,
+    "median": 53.316,
+    "std": 9.2698,
+    "min": 50.3221,
+    "max": 93.5122
+  },
+  "scheduling_compare_ms": {
+    "n": 5,
+    "mean": 2025.8433,
+    "median": 1840.5735,
+    "std": 442.44,
+    "min": 1575.0783,
+    "max": 2660.9474
+  },
+  "optimization_run_ms": {
+    "n": 5,
+    "mean": 14871.6098,
+    "median": 14759.681,
+    "std": 1737.5397,
+    "min": 12740.9838,
+    "max": 17516.116
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "dataset": "data/Steel_industry_data.csv",
+  "selected_model": "gradient_boosting",
+  "strongest_baseline_test_mae_kwh": 12.8135,
+  "mae_improvement_vs_strongest_baseline_pct": 17.74,
+  "pi80_q_lo_kwh": -21.783,
+  "pi80_q_hi_kwh": 18.6453,
+  "pi80_avg_width_kwh": 40.4283,
+  "pi80_test_coverage": 0.8285,
+  "models": {
+    "naive_same_time_yesterday": {
+      "validation": {
+        "mae_kwh": 15.222673132880699,
+        "rmse_kwh": 28.81223679846372,
+        "r2": 0.11679699759116524,
+        "wape": 0.633093070140217
+      },
+      "test": {
+        "mae_kwh": 14.61677269200931,
+        "rmse_kwh": 26.99653817202968,
+        "r2": 0.25473764980899627,
+        "wape": 0.5953252435835376
+      }
+    },
+    "naive_same_time_last_week": {
+      "validation": {
+        "mae_kwh": 12.887631425800192,
+        "rmse_kwh": 24.90656619861545,
+        "r2": 0.3400146443047529,
+        "wape": 0.535981432102877
+      },
+      "test": {
+        "mae_kwh": 12.813520170674943,
+        "rmse_kwh": 24.402786643849918,
+        "r2": 0.39106368728577046,
+        "wape": 0.5218807309591549
+      }
+    },
+    "ridge": {
+      "validation": {
+        "mae_kwh": 14.347600366747422,
+        "rmse_kwh": 20.40932512185985,
+        "r2": 0.5568366118959496,
+        "wape": 0.596699823088832
+      },
+      "test": {
+        "mae_kwh": 13.724981331567275,
+        "rmse_kwh": 19.95093757340698,
+        "r2": 0.5929763478211347,
+        "wape": 0.5590035520537046
+      }
+    },
+    "gradient_boosting": {
+      "validation": {
+        "mae_kwh": 10.947957123674248,
+        "rmse_kwh": 19.802496324594017,
+        "r2": 0.5827979165448196,
+        "wape": 0.4553126593922187
+      },
+      "test": {
+        "mae_kwh": 10.540960374608789,
+        "rmse_kwh": 18.83621082642529,
+        "r2": 0.6371892782654482,
+        "wape": 0.42932184380543675
+      }
+    }
+  },
+  "runtime_sec": 3.191
+}

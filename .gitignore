@@ -1,0 +1,35 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+.venv*/
+venv/
+env/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Raw Datasets (download from UCI ML Repository per README.md)
+data/*.csv
+
+# Generated Model & Runtime Config Artifacts
+backend/artifacts/*.joblib
+backend/artifacts/carbon_config.json
+
+# Logs, Backups & Historical Build Notes
+*.log
+*.zip
+PROGRESS.md
+
+# Unpublished / Internal Evaluation & Patent Packages (kept locally, excluded from public GitHub release)
+docs/complete_knowledge_package/
+documentation_evidence/

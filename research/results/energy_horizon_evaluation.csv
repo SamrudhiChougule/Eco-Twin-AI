@@ -1,0 +1,4 @@
+horizon_hours,horizon_steps,n_windows,mae_mean_kwh,mae_std_kwh,rmse_mean_kwh,wape_mean,pi80_coverage_mean,pi_width_kwh
+6,24,54,14.186,10.851,18.6612,1.3483,0.7762,40.4283
+12,48,54,15.6946,10.4601,20.3759,1.3922,0.7477,40.4283
+24,96,53,10.0415,5.3322,15.8848,0.8186,0.8357,40.4283

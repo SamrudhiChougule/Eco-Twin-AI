@@ -1,0 +1,671 @@
+{
+  "generated_at": "2026-12-09T13:55:19.138954+00:00",
+  "maintenance_multiseed": {
+    "reactive": {
+      "failures": {
+        "n": 5,
+        "mean": 22.6,
+        "median": 23.0,
+        "std": 5.9414,
+        "min": 13.0,
+        "max": 28.0
+      },
+      "preventive": {
+        "n": 5,
+        "mean": 0.0,
+        "median": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "jobs_completed": {
+        "n": 5,
+        "mean": 115.4,
+        "median": 116.0,
+        "std": 13.0882,
+        "min": 94.0,
+        "max": 127.0
+      },
+      "factory_emissions_kg": {
+        "n": 5,
+        "mean": 11434.5726,
+        "median": 11591.01,
+        "std": 873.6939,
+        "min": 10385.641,
+        "max": 12544.203
+      }
+    },
+    "predictive": {
+      "failures": {
+        "n": 5,
+        "mean": 2.2,
+        "median": 2.0,
+        "std": 0.8367,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "preventive": {
+        "n": 5,
+        "mean": 41.0,
+        "median": 40.0,
+        "std": 5.4314,
+        "min": 33.0,
+        "max": 47.0
+      },
+      "jobs_completed": {
+        "n": 5,
+        "mean": 115.4,
+        "median": 116.0,
+        "std": 13.0882,
+        "min": 94.0,
+        "max": 127.0
+      },
+      "factory_emissions_kg": {
+        "n": 5,
+        "mean": 11429.4144,
+        "median": 11601.029,
+        "std": 878.7524,
+        "min": 10386.45,
+        "max": 12512.347
+      }
+    }
+  },
+  "scheduling_multiseed": {
+    "benchmark_no_forecast": {
+      "FIFO": {
+        "makespan_h": {
+          "n": 5,
+          "mean": 23.4,
+          "median": 23.0,
+          "std": 3.2094,
+          "min": 19.0,
+          "max": 27.0
+        },
+        "total_cost": {
+          "n": 5,
+          "mean": 356.9706,
+          "median": 349.75,
+          "std": 44.4317,
+          "min": 296.666,
+          "max": 413.602
+        },
+        "total_emissions_kg": {
+          "n": 5,
+          "mean": 1341.1296,
+          "median": 1285.472,
+          "std": 167.418,
+          "min": 1156.072,
+          "max": 1574.608
+        },
+        "risk_exposure": {
+          "n": 5,
+          "mean": 1.7006,
+          "median": 0.2922,
+          "std": 2.9635,
+          "min": 0.1272,
+          "max": 6.9762
+        },
+        "peak_combined_kw": {
+          "n": 5,
+          "mean": 243.56,
+          "median": 256.5,
+          "std": 31.6451,
+          "min": 199.0,
+          "max": 272.4
+        }
+      },
+      "COST_AWARE": {
+        "makespan_h": {
+          "n": 5,
+          "mean": 31.4,
+          "median": 31.0,
+          "std": 2.881,
+          "min": 28.0,
+          "max": 36.0
+        },
+        "total_cost": {
+          "n": 5,
+          "mean": 306.9192,
+          "median": 315.611,
+          "std": 26.4964,
+          "min": 274.557,
+          "max": 331.727
+        },
+        "total_emissions_kg": {
+          "n": 5,
+          "mean": 1347.1904,
+          "median": 1331.848,
+          "std": 102.7908,
+          "min": 1218.484,
+          "max": 1487.748
+        },
+        "risk_exposure": {
+          "n": 5,
+          "mean": 3.7573,
+          "median": 0.531,
+          "std": 7.4914,
+          "min": 0.1567,
+          "max": 17.1541
+        },
+        "peak_combined_kw": {
+          "n": 5,
+          "mean": 249.1,
+          "median": 266.6,
+          "std": 36.1653,
+          "min": 189.2,
+          "max": 275.6
+        }
+      },
+      "CARBON_AWARE": {
+        "makespan_h": {
+          "n": 5,
+          "mean": 35.8,
+          "median": 37.0,
+          "std": 3.6332,
+          "min": 31.0,
+          "max": 39.0
+        },
+        "total_cost": {
+          "n": 5,
+          "mean": 325.6198,
+          "median": 322.926,
+          "std": 29.6812,
+          "min": 291.149,
+          "max": 362.374
+        },
+        "total_emissions_kg": {
+          "n": 5,
+          "mean": 1270.1024,
+          "median": 1268.68,
+          "std": 92.727,
+          "min": 1146.34,
+          "max": 1404.96
+        },
+        "risk_exposure": {
+          "n": 5,
+          "mean": 3.2965,
+          "median": 0.3959,
+          "std": 6.1573,
+          "min": 0.0896,
+          "max": 14.2644
+        },
+        "peak_combined_kw": {
+          "n": 5,
+          "mean": 246.46,
+          "median": 250.4,
+          "std": 36.995,
+          "min": 199.0,
+          "max": 293.7
+        }
+      },
+      "RISK_AWARE": {
+        "makespan_h": {
+          "n": 5,
+          "mean": 22.6,
+          "median": 22.0,
+          "std": 2.51,
+          "min": 19.0,
+          "max": 25.0
+        },
+        "total_cost": {
+          "n": 5,
+          "mean": 346.912,
+          "median": 335.594,
+          "std": 43.9837,
+          "min": 289.126,
+          "max": 392.72
+        },
+        "total_emissions_kg": {
+          "n": 5,
+          "mean": 1348.096,
+          "median": 1322.512,
+          "std": 122.7719,
+          "min": 1182.512,
+          "max": 1487.096
+        },
+        "risk_exposure": {
+          "n": 5,
+          "mean": 0.9855,
+          "median": 0.1461,
+          "std": 1.909,
+          "min": 0.064,
+          "max": 4.3993
+        },
+        "peak_combined_kw": {
+          "n": 5,
+          "mean": 247.46,
+          "median": 257.0,
+          "std": 30.9278,
+          "min": 195.4,
+          "max": 275.6
+        }
+      },
+      "COMBINED": {
+        "makespan_h": {
+          "n": 5,
+          "mean": 29.0,
+          "median": 28.0,
+          "std": 2.3452,
+          "min": 27.0,
+          "max": 32.0
+        },
+        "total_cost": {
+          "n": 5,
+          "mean": 330.0126,
+          "median": 332.491,
+          "std": 30.316,
+          "min": 282.131,
+          "max": 359.871
+        },
+        "total_emissions_kg": {
+          "n": 5,
+          "mean": 1331.324,
+          "median": 1347.124,
+          "std": 106.9974,
+          "min": 1161.42,
+          "max": 1456.276
+        },
+        "risk_exposure": {
+          "n": 5,
+          "mean": 2.9694,
+          "median": 0.3268,
+          "std": 5.6662,
+          "min": 0.1171,
+          "max": 13.0798
+        },
+        "peak_combined_kw": {
+          "n": 5,
+          "mean": 235.2,
+          "median": 241.1,
+          "std": 26.8603,
+          "min": 199.0,
+          "max": 267.2
+        }
+      }
+    },
+    "benchmark_forecast_aware": {
+      "FIFO": {
+        "makespan_h": {
+          "n": 5,
+          "mean": 26.0,
+          "median": 26.0,
+          "std": 2.1213,
+          "min": 24.0,
+          "max": 29.0
+        },
+        "total_cost": {
+          "n": 5,
+          "mean": 353.6952,
+          "median": 353.056,
+          "std": 34.6654,
+          "min": 311.381,
+          "max": 407.378
+        },
+        "total_emissions_kg": {
+          "n": 5,
+          "mean": 1363.6504,
+          "median": 1345.196,
+          "std": 120.067,
+          "min": 1208.58,
+          "max": 1532.792
+        },
+        "risk_exposure": {
+          "n": 5,
+          "mean": 1.7602,
+          "median": 0.2957,
+          "std": 3.035,
+          "min": 0.115,
+          "max": 7.1596
+        },
+        "peak_combined_kw": {
+          "n": 5,
+          "mean": 338.2658,
+          "median": 341.452,
+          "std": 31.0994,
+          "min": 298.793,
+          "max": 376.529
+        }
+      },
+      "COST_AWARE": {
+        "makespan_h": {
+          "n": 5,
+          "mean": 32.6,
+          "median": 31.0,
+          "std": 3.7815,
+          "min": 28.0,
+          "max": 37.0
+        },
+        "total_cost": {
+          "n": 5,
+          "mean": 313.159,
+          "median": 317.813,
+          "std": 24.7404,
+          "min": 276.528,
+          "max": 338.194
+        },
+        "total_emissions_kg": {
+          "n": 5,
+          "mean": 1353.24,
+          "median": 1340.256,
+          "std": 103.0493,
+          "min": 1212.616,
+          "max": 1494.74
+        },
+        "risk_exposure": {
+          "n": 5,
+          "mean": 3.7031,
+          "median": 0.3643,
+          "std": 7.5252,
+          "min": 0.1359,
+          "max": 17.1622
+        },
+        "peak_combined_kw": {
+          "n": 5,
+          "mean": 262.8866,
+          "median": 269.093,
+          "std": 32.6718,
+          "min": 224.752,
+          "max": 301.558
+        }
+      },
+      "CARBON_AWARE": {
+        "makespan_h": {
+          "n": 5,
+          "mean": 34.8,
+          "median": 37.0,
+          "std": 4.4944,
+          "min": 29.0,
+          "max": 39.0
+        },
+        "total_cost": {
+          "n": 5,
+          "mean": 326.2492,
+          "median": 331.858,
+          "std": 34.6301,
+          "min": 281.282,
+          "max": 359.512
+        },
+        "total_emissions_kg": {
+          "n": 5,
+          "mean": 1306.808,
+          "median": 1302.404,
+          "std": 98.4496,
+          "min": 1165.632,
+          "max": 1437.168
+        },
+        "risk_exposure": {
+          "n": 5,
+          "mean": 2.4634,
+          "median": 0.4623,
+          "std": 4.2171,
+          "min": 0.1468,
+          "max": 9.9589
+        },
+        "peak_combined_kw": {
+          "n": 5,
+          "mean": 269.784,
+          "median": 255.803,
+          "std": 54.6267,
+          "min": 231.436,
+          "max": 365.252
+        }
+      },
+      "RISK_AWARE": {
+        "makespan_h": {
+          "n": 5,
+          "mean": 26.8,
+          "median": 27.0,
+          "std": 3.2711,
+          "min": 22.0,
+          "max": 31.0
+        },
+        "total_cost": {
+          "n": 5,
+          "mean": 343.0036,
+          "median": 334.209,
+          "std": 24.0165,
+          "min": 315.913,
+          "max": 379.763
+        },
+        "total_emissions_kg": {
+          "n": 5,
+          "mean": 1370.9184,
+          "median": 1361.496,
+          "std": 128.9892,
+          "min": 1206.188,
+          "max": 1547.692
+        },
+        "risk_exposure": {
+          "n": 5,
+          "mean": 1.3158,
+          "median": 0.1554,
+          "std": 2.6116,
+          "min": 0.0778,
+          "max": 5.9868
+        },
+        "peak_combined_kw": {
+          "n": 5,
+          "mean": 264.1604,
+          "median": 259.878,
+          "std": 15.8941,
+          "min": 249.058,
+          "max": 288.558
+        }
+      },
+      "COMBINED": {
+        "makespan_h": {
+          "n": 5,
+          "mean": 32.8,
+          "median": 33.0,
+          "std": 4.2661,
+          "min": 28.0,
+          "max": 37.0
+        },
+        "total_cost": {
+          "n": 5,
+          "mean": 319.426,
+          "median": 320.887,
+          "std": 26.9659,
+          "min": 284.273,
+          "max": 355.57
+        },
+        "total_emissions_kg": {
+          "n": 5,
+          "mean": 1341.0032,
+          "median": 1360.384,
+          "std": 94.3946,
+          "min": 1216.564,
+          "max": 1466.656
+        },
+        "risk_exposure": {
+          "n": 5,
+          "mean": 3.1229,
+          "median": 0.5305,
+          "std": 5.7138,
+          "min": 0.1541,
+          "max": 13.3104
+        },
+        "peak_combined_kw": {
+          "n": 5,
+          "mean": 260.7848,
+          "median": 257.51,
+          "std": 29.0894,
+          "min": 224.752,
+          "max": 306.129
+        }
+      }
+    }
+  },
+  "cloud_multiseed": {
+    "FIRST_FIT": {
+      "workloads_completed": {
+        "n": 5,
+        "mean": 197.2,
+        "median": 198.0,
+        "std": 13.3304,
+        "min": 178.0,
+        "max": 215.0
+      },
+      "cloud_energy_kwh": {
+        "n": 5,
+        "mean": 676.64,
+        "median": 669.6,
+        "std": 56.4832,
+        "min": 607.8,
+        "max": 762.2
+      },
+      "cloud_emissions_kg": {
+        "n": 5,
+        "mean": 254.9608,
+        "median": 262.445,
+        "std": 25.4172,
+        "min": 221.098,
+        "max": 288.229
+      },
+      "mean_util_pct": {
+        "n": 5,
+        "mean": 70.042,
+        "median": 70.22,
+        "std": 1.1248,
+        "min": 68.67,
+        "max": 71.47
+      }
+    },
+    "BEST_FIT": {
+      "workloads_completed": {
+        "n": 5,
+        "mean": 197.2,
+        "median": 198.0,
+        "std": 13.3304,
+        "min": 178.0,
+        "max": 215.0
+      },
+      "cloud_energy_kwh": {
+        "n": 5,
+        "mean": 676.96,
+        "median": 677.6,
+        "std": 58.8478,
+        "min": 601.4,
+        "max": 764.6
+      },
+      "cloud_emissions_kg": {
+        "n": 5,
+        "mean": 255.2692,
+        "median": 258.938,
+        "std": 31.5974,
+        "min": 215.824,
+        "max": 297.24
+      },
+      "mean_util_pct": {
+        "n": 5,
+        "mean": 69.644,
+        "median": 70.28,
+        "std": 1.0728,
+        "min": 67.92,
+        "max": 70.47
+      }
+    },
+    "CONSOLIDATE": {
+      "workloads_completed": {
+        "n": 5,
+        "mean": 197.2,
+        "median": 198.0,
+        "std": 13.3304,
+        "min": 178.0,
+        "max": 215.0
+      },
+      "cloud_energy_kwh": {
+        "n": 5,
+        "mean": 669.28,
+        "median": 659.2,
+        "std": 55.2486,
+        "min": 606.2,
+        "max": 758.2
+      },
+      "cloud_emissions_kg": {
+        "n": 5,
+        "mean": 260.8864,
+        "median": 272.493,
+        "std": 30.2927,
+        "min": 224.704,
+        "max": 295.16
+      },
+      "mean_util_pct": {
+        "n": 5,
+        "mean": 70.62,
+        "median": 70.44,
+        "std": 1.6044,
+        "min": 68.6,
+        "max": 73.05
+      }
+    },
+    "SPREAD": {
+      "workloads_completed": {
+        "n": 5,
+        "mean": 197.2,
+        "median": 198.0,
+        "std": 13.3304,
+        "min": 178.0,
+        "max": 215.0
+      },
+      "cloud_energy_kwh": {
+        "n": 5,
+        "mean": 1400.32,
+        "median": 1392.8,
+        "std": 46.8258,
+        "min": 1338.2,
+        "max": 1468.6
+      },
+      "cloud_emissions_kg": {
+        "n": 5,
+        "mean": 571.6014,
+        "median": 572.317,
+        "std": 21.5485,
+        "min": 541.821,
+        "max": 601.013
+      },
+      "mean_util_pct": {
+        "n": 5,
+        "mean": 22.874,
+        "median": 22.81,
+        "std": 1.0002,
+        "min": 22.0,
+        "max": 24.52
+      }
+    },
+    "CARBON_AWARE": {
+      "workloads_completed": {
+        "n": 5,
+        "mean": 197.2,
+        "median": 198.0,
+        "std": 13.3304,
+        "min": 178.0,
+        "max": 215.0
+      },
+      "cloud_energy_kwh": {
+        "n": 5,
+        "mean": 688.96,
+        "median": 677.6,
+        "std": 65.0528,
+        "min": 627.0,
+        "max": 796.6
+      },
+      "cloud_emissions_kg": {
+        "n": 5,
+        "mean": 179.0528,
+        "median": 179.101,
+        "std": 22.3,
+        "min": 159.122,
+        "max": 214.91
+      },
+      "mean_util_pct": {
+        "n": 5,
+        "mean": 69.792,
+        "median": 70.1,
+        "std": 2.3321,
+        "min": 66.45,
+        "max": 72.84
+      }
+    }
+  }
+}

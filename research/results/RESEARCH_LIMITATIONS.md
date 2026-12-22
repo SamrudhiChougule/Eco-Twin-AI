@@ -1,0 +1,9 @@
+# Research Limitations & Scope Boundaries
+
+1. **Synthetic & Historical Datasets:** Predictive maintenance uses the synthetic **AI4I 2020** benchmark (`10,000` rows, `3.39%` failure rate), while energy forecasting uses **2018 Steel Industry** 15-minute meter observations (`35,040` rows). These datasets do not represent synchronized telemetry from the same physical factory.
+2. **No Physical Sensors or Live Plant Control:** Digital Twin machine sensors, tool wear, failures, and maintenance stops are software simulations. Module 1 risk scores are uncalibrated classifier scores, not physical hourly failure probabilities.
+3. **Assumed Profiles & Power Models:** Electricity tariffs (`PRICE_PROFILE`), 24h carbon multipliers (`CARBON_PROFILE`), regional cloud multipliers (`[0.6, 1.0, 1.4]`), and the linear server power equation (`0.05 * cap + 0.10 * cap * util`) are modeling assumptions.
+4. **Heuristic Scheduling & Finite Search:** The five scheduling policies are deterministic heuristics, and Joint Optimization selects the best-scoring feasible candidate from `39` generated schedules (`0.25` simplex grid + 4 single-objective policies), not a proven global MILP optimum.
+5. **Limited Seed Count & Strategy-Dependent RNG:** Multi-seed evaluations use `5` predefined seeds (`[7, 21, 42, 84, 123]`) and `3` seeds for sweeps. Because `reactive` and `predictive` maintenance alter machine downtime, job event exposure can differ slightly between strategies even with the same seed. No inferential statistical significance tests are claimed.
+6. **Local Simulated Cloud:** Cloud infrastructure is simulated locally in Python; no AWS, Azure, GCP, or external network latency is measured, and hardware wattage could not be measured (`Win32_Battery` exposes no power sensor).
+7. **Unverified Browser Interactions:** Live interactive browser verification for Phases 05–07 remains unverified due to `flash` model quota exhaustion (`RESOURCE_EXHAUSTED 429`).

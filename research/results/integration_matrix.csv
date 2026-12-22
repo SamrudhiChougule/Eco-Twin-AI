@@ -1,0 +1,11 @@
+connection,source,data,destination,method,result,limitation
+M1 -> Twin,Predictive Maintenance,Simulated sensor failure risk score,Digital Twin,Unit & closed-loop test,Verified,"Synthetic AI4I score, not physical probability"
+M1 -> Scheduling,Predictive Maintenance,Job-level sampled risk + machine risk,Production Scheduling,Scenario schema & RISK_AWARE tests,Verified,AI4I job risk is benchmark-sampled
+M2 -> Carbon,Energy Forecasting,15-min kWh forecast + 80% PI bounds,Carbon Accounting,Unit & API tests,Verified,Pointwise interval propagation only
+M2 -> Scheduling,Energy Forecasting,24h hourly background kW profile,Production Scheduling,Forecast-aware evaluation,Verified,Cyclic repetition >=24h; Steel != AI4I plant
+M3 -> Scheduling,Carbon Accounting,Snapshot factor_kg_per_kwh,Production Scheduling,Snapshot & refresh tests,Verified,Constant factor × assumed 24h multiplier
+M4 -> Optimization,Production Scheduling,39 candidate schedules & metrics,Joint Optimization,Pareto & preset tests,Verified,"Finite candidate grid, not global MILP"
+M5 -> Twin,Joint Optimization,Selected candidate assignments & meta,Digital Twin,Closed-loop dispatch test,Verified,Rejects stale snapshots cleanly
+M6 -> Scheduling,Digital Twin,"Machine availability, blocked slots, queue",Production Scheduling,Snapshot & feasibility check,Verified,In-memory simulation state
+M6 -> Cloud,Digital Twin,"Telemetry, job & alert cloud workloads",Cloud Resources,Factory-driven & policy-switch tests,Verified,"Local simulated servers, not AWS/GCP"
+Cloud -> M3,Cloud Resources,Server power (kW) × regional intensity,Sustainability Accounting,Non-double-counting check,Verified,Linear server power & assumed region mult

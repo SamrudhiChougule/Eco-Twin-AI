@@ -1,0 +1,6 @@
+factor_id,factor_kg_per_kwh,energy_kwh,emissions_kg,diff_vs_implied_kg,diff_vs_implied_pct,provenance
+dataset_implied,0.454563,1000.0,454.5632,0.0,0.0,"CO2 column is rounded to 0.01 t, so the fit is approximate."
+scenario_low,0.2,1000.0,200.0,-254.5632,-56.0017,Illustrative low assumption
+scenario_medium,0.5,1000.0,500.0,45.4368,9.9957,Illustrative medium assumption
+scenario_high,0.8,1000.0,800.0,345.4368,75.9931,Illustrative high assumption
+custom_0.4,0.4,1000.0,400.0,-54.5632,-12.0034,User-configured custom assumption

@@ -1,0 +1,59 @@
+{
+  "project": "Eco-Twin AI: An Intelligent Digital Twin Platform for Sustainable Cloud-Connected Smart Factories",
+  "seeds_5": [7, 21, 42, 84, 123],
+  "seeds_3": [7, 42, 123],
+  "maintenance_experiment": {
+    "steps": 200,
+    "policies": ["reactive", "predictive"],
+    "sweeps": {
+      "hazard_scale": [0.25, 0.5, 1.5],
+      "wear_per_step": [6.0, 12.0, 20.0],
+      "job_rate": [0.3, 0.6, 1.2]
+    }
+  },
+  "energy_horizon_backtest": {
+    "horizons_hours": [6, 12, 24],
+    "step_minutes": 15
+  },
+  "carbon_sensitivity": {
+    "reference_energy_kwh": 1000.0,
+    "factors": ["dataset_implied", "scenario_low", "scenario_medium", "scenario_high"],
+    "custom_factor": 0.4
+  },
+  "scheduling_experiment": {
+    "n_jobs": 12,
+    "n_machines_benchmark": 2,
+    "demand_limit_kw": 260.0,
+    "peak_penalty_weight": 1.0,
+    "policies": ["FIFO", "COST_AWARE", "CARBON_AWARE", "RISK_AWARE", "COMBINED"]
+  },
+  "optimization_experiment": {
+    "seed": 42,
+    "presets": {
+      "Balanced": {"makespan": 1, "cost": 1, "emissions": 1, "risk": 1},
+      "Productivity-focused": {"makespan": 3, "cost": 1, "emissions": 1, "risk": 1},
+      "Cost-focused": {"makespan": 1, "cost": 3, "emissions": 1, "risk": 1},
+      "Sustainability-focused": {"makespan": 1, "cost": 1, "emissions": 3, "risk": 1},
+      "Risk-focused": {"makespan": 1, "cost": 1, "emissions": 1, "risk": 3}
+    }
+  },
+  "cloud_experiment": {
+    "steps": 100,
+    "workload_rate": 2.0,
+    "policies": ["FIRST_FIT", "BEST_FIT", "CONSOLIDATE", "SPREAD", "CARBON_AWARE"],
+    "workload_modes": ["poisson", "factory_driven", "hybrid"],
+    "sweeps": {
+      "n_servers": [3, 6, 10],
+      "workload_rate": [1.0, 2.0, 4.0],
+      "n_machines": [3, 5, 10]
+    }
+  },
+  "closed_loop_experiment": {
+    "seed": 42,
+    "init_steps": 8,
+    "exec_steps": 30,
+    "n_jobs": 12,
+    "demand_limit_kw": 260.0,
+    "peak_penalty_weight": 1.0
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "maintenance": {
+    "selected_model": "gradient_boosting",
+    "comparison": {
+      "logistic_regression": {
+        "validation": {
+          "precision": 0.49206349206349204,
+          "recall": 0.45588235294117646,
+          "f1": 0.4732824427480916,
+          "roc_auc": 0.9202517963707222,
+          "pr_auc": 0.4306654643260453,
+          "confusion_matrix": {
+            "tn": 1900,
+            "fp": 32,
+            "fn": 37,
+            "tp": 31
+          },
+          "threshold": 0.92,
+          "n": 2000,
+          "positives": 68
+        },
+        "test": {
+          "precision": 0.54,
+          "recall": 0.39705882352941174,
+          "f1": 0.4576271186440678,
+          "roc_auc": 0.933853976373158,
+          "pr_auc": 0.45060737148264407,
+          "confusion_matrix": {
+            "tn": 1909,
+            "fp": 23,
+            "fn": 41,
+            "tp": 27
+          },
+          "threshold": 0.92,
+          "n": 2000,
+          "positives": 68
+        }
+      },
+      "random_forest": {
+        "validation": {
+          "precision": 0.8153846153846154,
+          "recall": 0.7794117647058824,
+          "f1": 0.7969924812030075,
+          "roc_auc": 0.9747823042260384,
+          "pr_auc": 0.8432460179165511,
+          "confusion_matrix": {
+            "tn": 1920,
+            "fp": 12,
+            "fn": 15,
+            "tp": 53
+          },
+          "threshold": 0.30000000000000004,
+          "n": 2000,
+          "positives": 68
+        },
+        "test": {
+          "precision": 0.8028169014084507,
+          "recall": 0.8382352941176471,
+          "f1": 0.8201438848920863,
+          "roc_auc": 0.9766776275727684,
+          "pr_auc": 0.8756712425340688,
+          "confusion_matrix": {
+            "tn": 1918,
+            "fp": 14,
+            "fn": 11,
+            "tp": 57
+          },
+          "threshold": 0.30000000000000004,
+          "n": 2000,
+          "positives": 68
+        }
+      },
+      "gradient_boosting": {
+        "validation": {
+          "precision": 0.9444444444444444,
+          "recall": 0.75,
+          "f1": 0.8360655737704918,
+          "roc_auc": 0.9774578309584703,
+          "pr_auc": 0.8496961194162199,
+          "confusion_matrix": {
+            "tn": 1929,
+            "fp": 3,
+            "fn": 17,
+            "tp": 51
+          },
+          "threshold": 0.33,
+          "n": 2000,
+          "positives": 68
+        },
+        "test": {
+          "precision": 0.9322033898305084,
+          "recall": 0.8088235294117647,
+          "f1": 0.8661417322834646,
+          "roc_auc": 0.9705349531116795,
+          "pr_auc": 0.8909124136079596,
+          "confusion_matrix": {
+            "tn": 1928,
+            "fp": 4,
+            "fn": 13,
+            "tp": 55
+          },
+          "threshold": 0.33,
+          "n": 2000,
+          "positives": 68
+        }
+      }
+    },
+    "importance": [
+      {
+        "feature": "rpm",
+        "importance": 0.42684769218063134,
+        "std": 0.039581213993395
+      },
+      {
+        "feature": "temp_diff",
+        "importance": 0.3750449597450517,
+        "std": 0.03029878560390308
+      },
+      {
+        "feature": "wear_torque",
+        "importance": 0.16551157115261333,
+        "std": 0.017055400840856782
+      },
+      {
+        "feature": "power_w",
+        "importance": 0.1317365129633736,
+        "std": 0.00956484178575136
+      },
+      {
+        "feature": "wear",
+        "importance": 0.06827812135656408,
+        "std": 0.00621364130940449
+      },
+      {
+        "feature": "type_code",
+        "importance": 0.032932424779861066,
+        "std": 0.010303133502712607
+      },
+      {
+        "feature": "torque",
+        "importance": 0.01915196614945507,
+        "std": 0.0033337845269525252
+      },
+      {
+        "feature": "proc_k",
+        "importance": 0.0013588013256437437,
+        "std": 0.0033659933646979
+      },
+      {
+        "feature": "air_k",
+        "importance": -0.0013197273089393003,
+        "std": 0.0024815136879403096
+      }
+    ],
+    "split_sizes": {
+      "train": 6000,
+      "validation": 2000,
+      "test": 2000
+    }
+  },
+  "energy": {
+    "selected_model": "gradient_boosting",
+    "selection_rule": "lowest validation MAE (baselines included)",
+    "models": {
+      "naive_same_time_yesterday": {
+        "validation": {
+          "mae_kwh": 15.222673132880699,
+          "rmse_kwh": 28.81223679846372,
+          "r2": 0.11679699759116524,
+          "wape": 0.633093070140217
+        },
+        "test": {
+          "mae_kwh": 14.61677269200931,
+          "rmse_kwh": 26.99653817202968,
+          "r2": 0.25473764980899627,
+          "wape": 0.5953252435835376
+        }
+      },
+      "naive_same_time_last_week": {
+        "validation": {
+          "mae_kwh": 12.887631425800192,
+          "rmse_kwh": 24.90656619861545,
+          "r2": 0.3400146443047529,
+          "wape": 0.535981432102877
+        },
+        "test": {
+          "mae_kwh": 12.813520170674943,
+          "rmse_kwh": 24.402786643849918,
+          "r2": 0.39106368728577046,
+          "wape": 0.5218807309591549
+        }
+      },
+      "ridge": {
+        "validation": {
+          "mae_kwh": 14.347600366747422,
+          "rmse_kwh": 20.40932512185985,
+          "r2": 0.5568366118959496,
+          "wape": 0.596699823088832
+        },
+        "test": {
+          "mae_kwh": 13.724981331567275,
+          "rmse_kwh": 19.95093757340698,
+          "r2": 0.5929763478211347,
+          "wape": 0.5590035520537046
+        }
+      },
+      "gradient_boosting": {
+        "validation": {
+          "mae_kwh": 10.947957123674248,
+          "rmse_kwh": 19.802496324594017,
+          "r2": 0.5827979165448196,
+          "wape": 0.4553126593922187
+        },
+        "test": {
+          "mae_kwh": 10.540960374608789,
+          "rmse_kwh": 18.83621082642529,
+          "r2": 0.6371892782654482,
+          "wape": 0.42932184380543675
+        }
+      }
+    },
+    "splits": {
+      "train": {
+        "start": "2018-01-08T00:00:00",
+        "end": "2018-09-15T14:00:00",
+        "rows": 24057
+      },
+      "validation": {
+        "start": "2018-09-15T14:15:00",
+        "end": "2018-11-08T06:45:00",
+        "rows": 5155
+      },
+      "test": {
+        "start": "2018-11-08T07:00:00",
+        "end": "2018-12-31T23:45:00",
+        "rows": 5156
+      }
+    },
+    "interval": {
+      "nominal": 0.8,
+      "method": "empirical 10th/90th percentile of validation residuals",
+      "lower_offset_kwh": -21.78303702086573,
+      "upper_offset_kwh": 18.645288206665683,
+      "test_coverage": 0.8285492629945694
+    },
+    "horizon": "day-ahead (up to 96 steps = 24 h); features use lags >= 24 h only",
+    "excluded_features": [
+      "Load_Type",
+      "CO2(tCO2)",
+      "reactive power",
+      "power factor",
+      "NSM"
+    ],
+    "kind": "Predicted (held-out evaluation, not future)"
+  }
+}

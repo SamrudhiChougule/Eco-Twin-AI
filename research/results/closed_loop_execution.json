@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "init_step": 8,
+  "exec_steps": 30,
+  "selected_candidate": "COMBINED(t=0.00,c=0.00,e=0.50,r=0.50)",
+  "selected_policy": "COMBINED",
+  "planned": {
+    "makespan_h": 28,
+    "total_energy_kwh": 3641.7,
+    "total_emissions_kg": 1266.7479999999998,
+    "total_cost": 325.302,
+    "peak_combined_kw": 275.177,
+    "factor_kg_per_kwh": 0.4,
+    "forecast_aware": true
+  },
+  "actual": {
+    "elapsed_steps": 30,
+    "actual_makespan_h": 28,
+    "all_completed": true,
+    "completed_jobs": 12,
+    "running_jobs": 0,
+    "pending_jobs": 0,
+    "interrupted_jobs": 0,
+    "delayed_jobs": 3,
+    "total_tardiness_h": 1,
+    "dispatched_energy_kwh": 3641.7,
+    "dispatched_emissions_kg": 1256.588,
+    "factory_energy_kwh": 6011.5155,
+    "factory_emissions_kg": 2133.0083,
+    "standby_energy_kwh": 242.0
+  },
+  "deviations_count": 5,
+  "rerouted_jobs": 3,
+  "cloud_by_source": {
+    "poisson": 75,
+    "factory_telemetry": 24,
+    "factory_job_event": 41,
+    "factory_alert": 3
+  },
+  "cloud_energy_kwh": 315.4,
+  "cloud_emissions_kg": 114.112,
+  "policy_switch_preserved_state": true,
+  "runtime_sec": 35.656
+}
